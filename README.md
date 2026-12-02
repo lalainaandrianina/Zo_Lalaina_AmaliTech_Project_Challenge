@@ -11,6 +11,9 @@ examines how delivery performance is related to customer review scores.
 
 The main goal is to help a logistics team identify areas that may need
 closer attention and improve the delivery experience.
+## Executive summary
+
+This project analysed 96,470 delivered orders from the Olist Brazilian E-Commerce dataset to assess last mile delivery performance. Overall, 8.11% of orders arrived late, with Alagoas and Maranhão recording the highest late delivery rates. The analysis also found that late deliveries were associated with lower customer review scores, while March 2018 had the highest late delivery rate among months with at least 100 orders. These findings can help logistics teams identify areas and periods that may require closer attention.
 
 ## Project objectives
 

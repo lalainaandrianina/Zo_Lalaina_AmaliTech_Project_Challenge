@@ -165,6 +165,7 @@ when it is run:
 2.  `state_delivery_performance.csv`
 3.  `customer_satisfaction_by_delivery.csv`
 4.  `category_delivery_performance.csv`
+5.  [View or download the HTML notebook](Zo_Lalaina_AmaliTech_Project_Challenge.html)
 
 ## How to run the project
 
